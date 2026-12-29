@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this Chemical Engineering software, please cite it as below."
+title: "G-02: 1D Spiral-Wound Reverse Osmosis (RO) Concentration Polarization & Energy Recovery Optimizer (`WaterTAP`)"
+authors:
+  - family-names: "Anbuselvan"
+    alias: "25ch004-Anbu"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: "MIT"
+repository-code: "https://github.com/25ch004-Anbu/ro-membrane-concentration-erd"

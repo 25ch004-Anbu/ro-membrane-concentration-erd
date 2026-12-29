@@ -1,0 +1,33 @@
+[project]
+name = "ro-membrane-concentration-erd"
+version = "1.0.0"
+description = "1D spiral-wound Reverse Osmosis (RO) finite-volume concentration-polarization simulator with osmotic van 't Hoff pressure, feed-spacer pressure drop, and Energy Recovery Device (PX/ERD) SEC optimization."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Anbuselvan", email = "25ch004-Anbu@users.noreply.github.com" }]
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+ro-membrane-concentration-erd = "ro_erd.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ro_erd"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
